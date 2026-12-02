@@ -7,211 +7,110 @@ site:
 
 <!-- markdownlint-disable MD033-->
 <div class="page-subtitle">
-Explaining your project clearly at concept and final stage
+Telling your project's story in three minutes
 </div>
 <!-- markdownlint-enable MD033 -->
 
 ---
 
-## 1. Why presentations matter
+## 1. Two presentations, three minutes each
 
-Presentations are part of the SDS320 project process. They help you receive feedback, communicate decisions and show how your project develops over time.
+You present your project twice, and both times you have **three minutes**.
 
-You will present your project twice:
+| | Concept presentation | Final presentation |
+| --- | --- | --- |
+| Purpose | Get feedback on your plan | Show what you did, found and learned |
+| Slides | None, spoken only | A few slides (see section 3) |
+| Core message | "This is what I want to find out, and how" | "This is what I found, and how far it holds" |
 
-- a concept presentation,
-- a final presentation.
+Three minutes is about 400 spoken words. That is enough for **one clear story**, not for your whole project. Everything you leave out is still in your report and repository.
 
-The two presentations have different purposes. The concept presentation explains what you plan to do. The final presentation explains what you implemented, found and learned.
+```{important}
+The main reason presentations run over is too much content, not speaking too slowly. Cut content first, before you practise speaking faster.
+```
 
 ---
 
-## 2. Concept presentation
+## 2. Tell one story
 
-The concept presentation focuses on your project plan.
+The format comes from the [Three Minute Thesis (3MT®)](https://threeminutethesis.uq.edu.au/about) competition, where researchers explain their work to a general audience in three minutes. Its advice fits SDS320 well:
 
-It should explain:
+- **Tell a story with a beginning, middle and end.** Open with something that catches attention, make your points, then say why it matters.
+- **Know your one take-away.** Decide what the audience should remember, and build everything else around it.
+- **Speak to a student from another field.** Avoid jargon and acronyms, or explain them in a few words.
+- **Less is more.** Every sentence and every slide should support the take-away.
 
-- motivation,
-- research question,
-- planned data sources,
-- intended methods,
-- expected output,
-- possible bottlenecks.
+A simple story arc for three minutes:
 
-The goal is to receive feedback early enough to improve the project before most implementation work is completed.
+| Part | Time | Concept presentation | Final presentation |
+| --- | --- | --- | --- |
+| **Hook** | ~20 s | Why this place or problem is interesting | Same, or your most striking map |
+| **Question** | ~20 s | Your research question | Your research question |
+| **Approach** | ~50 s | Planned data and method | What you did, in one workflow picture |
+| **Result** | ~60 s | Expected output | Your key result, explained on one figure |
+| **So what** | ~30 s | Main risk and your questions for feedback | What it means, its main limitation, what changed |
 
-A useful structure is:
+Start and end with your research question: say it early, and come back to it in your last sentence. In the concept presentation, it is better to be clear about open questions. and inviting feedback. It is also important to invite feedback.
+
+---
+
+## 3. Slides for the final presentation
+
+Slides help the audience see your result, but each topic on screen also takes time. As a recommendation, plan for **about three topics** plus a title:
 
 ```text
-1. Project title and motivation
-2. Research question
-3. Study area and planned data
-4. Intended method or workflow
-5. Expected output
-6. Main risks or bottlenecks
-7. Questions for feedback
+1. Title: project question, your name
+2. Approach: study area and workflow diagram
+3. Key result: one figure or map
+4. Take-away: what it means, main limitation, what changed from the concept
 ```
 
-Keep the presentation focused. At this stage, it is better to be clear about open questions than to pretend that everything is already solved.
+A topic can span several slides, for example a figure that builds up step by step, or a before/after comparison. What matters is that the audience follows one topic at a time, not the exact slide count.
+
+- **One message per topic.** Give each slide a title that states the message, e.g. "Forest loss is concentrated along new roads" rather than "Results".
+- **Show only your key result.** One clear result figure is more convincing than five crowded ones. The rest belongs in the report.
+- **Skip live demos.** In three minutes, a demo almost always runs over. Show a screenshot instead.
+
+For readable figures and maps, see [Figures and maps](08_figures-and-maps.md). You are free to use your own slide style and format; if you want a starting point, UZH slide templates are available from the [Corporate Design website](https://www.cd.uzh.ch/en/templates.html#Presentations).
 
 ---
 
-## 3. Final presentation
+## 4. Practise with a timer
 
-The final presentation focuses on what you actually implemented, found and learned.
+1. **Write it out** once, using the story arc. Aim for about 400 words.
+2. **Read it aloud with a timer.** If it takes longer than 2:45, cut a point rather than talking faster.
+3. **Rehearse for a friend** outside the course and ask what they remember. If they cannot repeat your take-away, simplify it.
 
-It should present:
+Pause after your key result. A short pause helps the audience more than an extra sentence.
 
-- implemented workflow,
-- key results,
-- figures or maps,
-- interpretation,
-- limitations,
-- remaining challenges,
-- changes from the concept,
-- decisions made during implementation,
-- what you would improve with more time.
-
-The final presentation should show development from idea to implemented spatial analytics workflow.
+```{seealso}
+- [3MT Competitor guide](https://threeminutethesis.uq.edu.au/resources/3mt-competitor-guide): tips on story, slides and delivery
+- [3MT Judging criteria](https://threeminutethesis.uq.edu.au/judging-criteria): a good self-check for content and engagement
+- [Watch 3MT presentations](https://threeminutethesis.uq.edu.au/watch-3mt): winning talks from many disciplines
+- [3MT at UZH](https://www.grc.uzh.ch/en/skills/3MT.html): the UZH Graduate Campus competition and training
+```
 
 ---
 
-## 4. Concept vs. final presentation
+## 5. Mini task
 
-| Concept presentation | Final presentation |
-| --- | --- |
-| What I plan to investigate | What I actually investigated |
-| Planned data | Data actually used and why |
-| Intended method | Implemented workflow and changes |
-| Expected output | Actual output and key result |
-| Possible bottlenecks | Real challenges and how I responded |
-| Questions for feedback | Limitations and next steps |
-
-A strong final presentation is honest about changes. If your project became smaller, explain why. If you changed methods, explain what you learned. If the output is limited, explain what can and cannot be concluded.
-
----
-
-## 5. Possible presentation formats
-
-Suitable formats include:
-
-- short live demo,
-- repository walkthrough,
-- workflow diagram,
-- key result explanation,
-- before/after comparison,
-- focused discussion of limitations,
-- comparison between planned and final implementation.
-
-Live demos can be useful, but they can also fail or take too long. Keep them short and have screenshots or figures as backup.
-
----
-
-## 6. Slide structure
-
-A possible final-presentation slide outline is:
+Write your three-minute story in five sentences, one per part of the story arc.
 
 ```text
-1. Title and project question
-2. Motivation and study area
-3. Data sources
-4. Workflow diagram
-5. Method and implementation
-6. Key result figure or map
-7. Evaluation or plausibility check
-8. Limitations and uncertainty
-9. What changed from the concept
-10. Conclusion and next steps
+Hook:      ...
+Question:  My project asks ...
+Approach:  I use ... and ...
+Result:    The main result shows ...
+So what:   This means ..., but ... remains uncertain.
 ```
 
-This is a recommendation, not a rule. Adapt it to your project and time limit.
-
-<!-- TODO: add final presentation duration and slide-number recommendation if provided. -->
-
-UZH presentation templates are available from the Corporate Design website:
-
-<https://www.cd.uzh.ch/en/templates.html#Presentations>
-
-<!-- TODO: confirm whether use of the UZH slide template is required or only recommended for SDS320. -->
+Read it aloud. If you cannot say what your audience should remember in one sentence, your presentation will not be clear in three minutes either.
 
 ---
 
-## 7. Designing presentation visuals
+## 6. Key takeaways
 
-Use figures and maps that are readable from a distance.
-
-Check:
-
-- title is clear,
-- labels are readable,
-- legend is simple,
-- colours are interpretable,
-- main message is visible,
-- map has enough context,
-- figure is not overloaded,
-- limitation is mentioned where needed.
-
-For more, see [Figures and maps](08_figures-and-maps.md).
-
-```{tip}
-One clear key-result slide is often more convincing than five crowded result slides.
-```
-
----
-
-## 8. Explaining limitations
-
-Limitations show that you understand your data, method and result.
-
-Useful phrasing:
-
-```text
-This result should be interpreted carefully because ...
-The main uncertainty comes from ...
-The workflow worked for ..., but not yet for ...
-With more time, I would improve ...
-```
-
----
-
-## 9. Flags & checks
-
-| Red flag | First check |
-| --- | --- |
-| Too much background | Move quickly to the project question. |
-| The research question is unclear | State it early and return to it at the end. |
-| Too many figures | Select only visuals that support the main story. |
-| No workflow explanation | Include a simple workflow diagram. |
-| Method and result are disconnected | Explain how the method produced the output. |
-| No limitations | Discuss uncertainty, data limits or implementation limits. |
-| Final presentation repeats the concept | Focus on what changed, what worked and what you learned. |
-| Live demo is too long | Use a short demo or screenshots as backup. |
-| Repository is not mentioned | Show where the main workflow and README are located. |
-
----
-
-## 10. Mini task
-
-Write a one-minute explanation of your project.
-
-```text
-My project investigates ...
-This matters because ...
-I use ...
-My workflow ...
-The main result shows ...
-The main limitation is ...
-```
-
-Read it aloud. If it takes too long or feels unclear, simplify the project story.
-
----
-
-## 11. Key takeaways
-
-- The concept presentation is for feedback on the plan.
-- The final presentation explains implementation, results and learning.
-- The final presentation should show development, not repetition.
-- Clear figures, a workflow diagram and honest limitations make the presentation stronger.
-- Your audience should understand what you asked, what you did, what you found and what remains uncertain.
+- Both presentations last three minutes; plan for one story, not the whole project.
+- Use a story arc: hook, question, approach, result, so what.
+- For the final presentation, plan for about three topics on your slides, with one message each.
+- Cut content before you speed up, and practise with a timer.
