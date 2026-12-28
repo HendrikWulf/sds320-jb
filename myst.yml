@@ -4,7 +4,7 @@ project:
   id: fa6c6ca1-98b8-4b2e-ba39-cabf6f1631d2
   title: Spatial Data Analytics
   # copyright: '2026'
-  github: HendrikWulf/sd320-jb  # https://github.com/HendrikWulf/SDS320
+  github: HendrikWulf/sds320-jb
   # authors:
   #  - name: Hendrik Wulf
   #    affiliation: University of Zurich
